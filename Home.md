@@ -41,5 +41,12 @@
 |Retornar a página de dashboard - Intentar Invitar Staff sin correo electrónico - Validar que el sistema genere error.|
 |Retornar a página de dashboard - Intentar Invitar Staff con correo electrónico erroneo - Validar que el sistema genere error de correo erroneo.|
 
-
+|Herramienta| Ventajas | Desventajas |
+|----------|--------|------------|
+|Kraken  |  Usa lenguaje de alto nivel    | No tiene interfaz gráfica   |
+||| Poca documentación  |
+|Cypress | Tiene interfaz gráfica   |           |
+||Fácil de instalar ||
+||Usa Hooks de mocha, lo que facilita la escritura de las pruebas ||
+||Tiene herramientas para ubicar los selectores ||
 
